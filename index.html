@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Chocolate Day 💗</title>
+<link href="
+https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+ rel="stylesheet">
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+body{
+  height:100vh;
+  background:linear-gradient(135deg,#ffd1dc,#fcbad3,#ffb6c1);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  overflow:hidden;
+  color:#5a1a2f;
+}
+.page{
+  display:none;
+  width:100%;
+  max-width:380px;
+  padding:20px;
+  animation:fade 0.8s ease;
+}
+.page.active{
+  display:block;
+}
+h1,h2{
+  margin-bottom:12px;
+  font-weight:600;
+}
+img{
+  width:100%;
+  max-width:260px;
+  border-radius:20px;
+  margin:15px 0;
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+.small-text{
+  font-size:0.95rem;
+  margin-top:5px;
+}
+@keyframes fade{
+  from{opacity:0;transform:scale(0.95)}
+  to{opacity:1;transform:scale(1)}
+}
+</style>
+</head>
+<body>
+<!-- PAGE 1 -->
+<div class="page active">
+  <h1>Happy Chocolate Day 🍫💗</h1>
+  <img src="gif1.gif" alt="Chocolate GIF">
+</div>
+<!-- PAGE 2 -->
+<div class="page">
+  <h2>Hey My 💕</h2>
+  <img src="photo1.jpg" alt="Photo 1">
+</div>
+<!-- PAGE 3 -->
+<div class="page">
+  <h2>You Make My Heart 💖</h2>
+  <img src="photo2.jpg" alt="Photo 2">
+</div>
+<!-- PAGE 4 -->
+<div class="page">
+  <h2>My Mind Gets 💭</h2>
+  <img src="photo3.jpg" alt="Photo 3">
+  <div class="small-text">When I See You 💗</div>
+</div>
+<!-- PAGE 5 -->
+<div class="page">
+  <h2>You Are True 💞</h2>
+  <img src="photo4.jpg" alt="Photo 4">
+  <div class="small-text">Of My Life</div>
+</div>
+<!-- PAGE 6 -->
+<div class="page">
+  <h2>I Give You 💝</h2>
+  <img src="photo5.jpg" alt="Photo 5">
+  <div class="small-text">For Being There For Me 💕</div>
+</div>
+<script>
+let pages = document.querySelectorAll(".page");
+let current = 0;
+document.body.addEventListener("click", () => {
+  if(current < pages.length - 1){
+    pages[current].classList.remove("active");
+    current++;
+    pages[current].classList.add("active");
+  }
+});
+</script>
+</body>
+</html>
